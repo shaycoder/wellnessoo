@@ -1,0 +1,81 @@
+.membership {
+    &__title {
+        text-align: center;
+        margin: 1.2rem 0 3rem 0;
+        color: #004523;
+        font-size: 1.8rem;
+        font-weight: bold;
+        @mixin atMedium {
+            font-size: 3rem;
+        }
+    }
+}
+
+.memberships {
+    display: grid;
+    @mixin atMedium {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    gap: 2.5rem;
+    place-items: center;
+
+    &__item {
+        background: #004523;
+        text-align: center;
+        padding: 2.5rem;
+        border-radius: 2rem;
+
+        h2 {
+            color: #004523;
+            font-size: 4rem;
+        }
+
+        p {
+            color: #004523;
+            span {
+                font-size: 1.5rem;
+            }
+        }
+    }
+}
+
+.grid-flow {
+    display: grid;
+    /*align-content: start;*/
+    gap: 0rem;
+}
+
+.round {
+    display: grid;
+    place-content: center;
+    width: 10rem;
+    background: #212529;
+    border-radius: 50%;
+    aspect-ratio: 1 / 1;
+    margin-inline: auto;
+}
+
+.gold {
+    background: #f2f28d;
+}
+
+.light-gold {
+    background: #f0eee8;
+}
+
+.platinum {
+    background: #e9e7e2;
+}
+
+.light-platinum {
+    background: #f0eee8;
+}
+
+.solitaire {
+    background: #e9d3c0;
+}
+
+.light-solitaire {
+    background: #dbc7b5;
+}
+

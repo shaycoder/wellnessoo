@@ -1,0 +1,99 @@
+.hero-section {
+    /*background: url('./assets/images/bg-one.jpg') no-repeat center;
+    background-size: cover;*/
+    background-image: linear-gradient(180deg, rgba(255,255,255,0) 0, rgba(0,69,35,0.7) 0),url('./assets/images/bg-two.webp');
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    @mixin atMedium {
+        height: 100vh;
+    }
+    /*opacity: 0.5;*/
+    position: relative;
+
+    &__nav {
+        @mixin forSmall {
+            display: none;
+        }
+        ul {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding-top: .5rem;
+        }
+
+        li {
+            margin: 0 2rem;
+            padding-bottom: 8px;
+            transition: flex;
+            transition-duration: 0.2s;
+            cursor: pointer;
+            
+            a {
+                font-size: 1.4rem;
+                color: white;
+                text-decoration: none;
+            }
+        }
+        transition: all 1s ease-out;
+        &--is-visible {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: $black;
+            position: absolute;
+            top: 0;
+            right: 0;
+            height: 100vh;
+            width: 50%;
+            z-index: 1;
+            ul {
+                flex-direction: column;
+                li {
+                    margin-bottom: 2.5rem;
+                }
+            }
+        }
+    }
+
+    h1 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        padding: 2rem;
+        font-size: 3rem;
+        @mixin atMedium {
+            font-size: 5rem;
+        }
+        letter-spacing: 1.2;
+    }
+
+    &__desc {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        @mixin atMedium {
+            position: absolute;
+            top: 65%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+        
+        p {
+            color: white;
+            font-size: 1.2rem;
+            padding: 2rem;
+            @mixin atMedium {
+                font-size: 2rem;
+            }
+        }
+        
+    }
+    
+}
+
+.inner-section {
+    height: 40vh;
+    background-size: cover !important;
+    background-position: center bottom;
+}

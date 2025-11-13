@@ -1,0 +1,120 @@
+html {
+    scroll-behavior: smooth;
+}
+
+html, body {
+    overflow-x: hidden; 
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Nunito Sans', serif;
+}
+
+img {
+    max-width: 100%;
+    height: auto; 
+}
+
+* {
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+    font-size: 1.35rem;
+}
+
+h1, h2 {
+    margin: 0;
+    padding: 0;
+}
+
+h1, h2, h3 {
+    font-family: 'Times New Roman', serif;
+}
+
+h2 {
+    text-align: center;
+    margin: 1.2rem 0 3rem 0;
+    font-size: 1.6rem;
+    @mixin atMedium {
+        font-size: 2.2rem;
+    }
+}
+
+p {
+    font-size: 1.15rem;
+    @mixin atMedium {
+        font-size: 1.25rem;
+    }
+    color: $black;
+}
+
+ul {
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+}
+
+ul li {
+    font-family: 'Lato', sans-serif;
+    padding: 10px;
+    font-size: 1.05rem;
+    line-height: 1.6;
+
+    @mixin atMedium {
+        font-size: 1.1rem;
+    }
+    color: $black;
+    font-weight: 500;
+
+}
+
+.go-to-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    @mixin atMedium {
+        right: 30px;
+    }
+    z-index: 99;
+    font-size: 1.5rem;
+
+    a {
+       color: $gold;
+    }
+}
+
+.span-bl-mb {
+    display: inline-block;
+    margin-bottom: 0.5rem;
+    color: $white;
+}
+
+.who-btn {
+    padding: 1rem 2rem;
+    font-size: 1.2rem;
+    font-weight: 500;
+    margin-top: 1rem;
+    background-color: #212529;
+    color: $white !important;
+    cursor: pointer;
+    border: none;    
+    transition: transform .5s ease-out;
+    &:hover {
+        text-decoration: none;
+        transform: scale(.9);
+    }
+}
+
+.fa-volume-up {
+    color: $white;
+    opacity: .5;
+}
+
+.mt-2 {
+    margin-top: 2rem !important;
+}

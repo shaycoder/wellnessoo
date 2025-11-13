@@ -1,0 +1,69 @@
+footer {
+    background-color: #212529;
+}
+
+.footer {
+    display: grid;
+    @mixin atMedium {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    gap: 2rem;
+
+    &__top {
+        display: flex;
+        flex-direction: column;
+
+        h2 {
+            text-align: left;
+            color: $white;
+            font-size: 2rem;
+            @mixin atMedium {
+                font-size: 3rem;
+            }
+        }
+
+        p {
+            color: $white;
+        }
+    }
+
+    &__info {
+        display: flex;
+        flex-direction: column;
+        gap: 3rem;
+        padding-inline: 2rem;
+        @mixin atMedium {
+            padding-inline: 6rem;
+        }        
+
+        & > div {
+            display: flex;
+            gap: 2rem;
+            p {
+                color: $white;
+                margin-top: .3rem;
+            }
+            span {
+                margin-top: .5rem;
+            }
+           
+        }
+    }
+}
+
+.footer-text {
+    text-align: center;
+    p {
+        color: $white;
+    }    
+    padding: 20px 5px 5px 5px;
+}
+
+.fa-clr {
+    font-size: 1.7rem;
+    color: $white;
+}
+
+.text-bold {
+    font-size: 1.4rem;
+}

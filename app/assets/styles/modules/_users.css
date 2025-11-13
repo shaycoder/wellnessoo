@@ -1,0 +1,45 @@
+.users {
+    background: url('./assets/images/bg5.jpg') no-repeat center;
+    background-size: cover;
+    color: $black;
+
+    h2 {
+        @mixin textGradient;
+        @mixin forSmall {
+            font-size: 2rem;
+            text-align: left;
+        }
+    }
+
+    h3 {
+        font-size: 1.8rem;
+        margin-top: 1.6rem;
+        @mixin atMedium {
+            margin-top: 3rem;
+        }        
+        margin-bottom: 1.2rem;
+        @mixin forSmall {
+            font-size: 1.5rem;
+        }
+        text-align: center;
+    }
+
+    &__two-layout {
+        display: grid;
+        @mixin atMedium {
+            grid-template-columns: repeat(2, 1fr);
+        }
+        gap: 2rem;
+
+        img {
+            @mixin atMedium {
+                /*padding: 3rem 3rem 3rem 0;*/
+            }
+        }
+
+        div {
+            padding: 3rem 3rem 3rem 0;
+            /*place-content: center;*/
+        }
+    }
+}

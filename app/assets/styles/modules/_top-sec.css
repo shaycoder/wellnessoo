@@ -1,0 +1,65 @@
+.top-sec {
+    /*background: url('./assets/images/bg5.jpg') no-repeat center;
+    background-size: cover;*/
+    &__title {
+        text-align: center;
+        margin: 1.2rem 0 3rem 0;
+        color: #004523;
+        font-size: 1.6rem;
+        font-weight: bold;
+        @mixin atMedium {
+            font-size: 2.5rem;
+        }
+    }
+  
+    .items {
+      display: grid;
+      @mixin atMedium {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2rem;
+      }
+    }
+    
+    .item {
+      padding: 1.5rem;
+      @mixin forSmall {
+        padding: 0;
+      }
+      @mixin atMedium {
+          margin: 0 20px;
+          background-color: $white;
+      }
+      
+      border-radius: 10px;
+      &:nth-child(1) {
+          padding: 0;
+      }
+  
+      img {
+        @mixin atMedium {
+          padding: 1.5rem;
+        }
+      }
+    }
+    
+    .item h3 {
+        margin-top: 2.2rem;
+        color: #004523;
+        font-size: 1.8rem;
+        @mixin atMedium {
+          font-size: 3rem;
+        }
+        font-weight: bold;
+        text-transform: uppercase;
+        text-decoration-thickness: 1rem;
+    }
+    
+    .item p {
+      margin-top: 1.2rem;
+      color: #555;
+      font-size: 1.25rem;
+      @mixin forSmall {
+        font-size: 1.15rem;
+      }
+    }      
+  }

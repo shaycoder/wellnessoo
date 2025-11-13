@@ -1,0 +1,62 @@
+.collaboration {
+  background: url('./assets/images/bg5.jpg') no-repeat center;
+  background-size: cover;
+  &__title {
+      text-align: center;
+      margin: 1.2rem 0 3rem 0;
+      color: #004523;
+      font-size: 1.8rem;
+      font-weight: bold;
+      @mixin atMedium {
+          font-size: 3rem;
+      }
+  }
+
+  .items {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    /*align-items: stretch; /* Default */
+  }
+  
+  .item {
+    flex: 1;
+    padding: 1.5rem;
+    @mixin forSmall {
+      flex: auto;
+      padding: 0;
+    }
+    @mixin atMedium {
+        margin: 0 20px;
+        background-color: $white;
+        box-shadow: 10px 10px 49px -17px rgba(0,69,35,0.5);
+    }
+    
+    border-radius: 10px;
+    &:nth-child(1) {
+        padding: 0;
+    }
+
+    img {
+      @mixin atMedium {
+        padding: 1.5rem;
+      }
+      background-color: none;
+      box-shadow: none;
+    }
+  }
+  
+  .item h3 {
+    margin-top: 2.2rem;
+    text-align: center;
+  }
+  
+  .item p {
+    margin-top: 1.2rem;
+    color: #555;
+    font-size: 1.25rem;
+    @mixin forSmall {
+      font-size: 1.15rem;
+    }
+  }      
+}
